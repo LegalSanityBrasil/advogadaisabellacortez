@@ -16,7 +16,7 @@ export default function WhatsAppFloatingButton() {
       transition={{ delay: 1, duration: 0.5 }}
       whileHover={{ scale: 1.06 }}
       whileTap={{ scale: 0.96 }}
-      className="fixed bottom-6 right-6 z-40 flex items-center gap-2 rounded-full bg-navy-900 text-white pl-4 pr-5 py-3.5 shadow-soft lg:hidden"
+      className="fixed bottom-6 right-6 z-40 flex items-center gap-2 rounded-full bg-navy-900 text-white pl-4 pr-5 py-3.5 shadow-soft"
     >
       <MessageCircle size={20} />
       <span className="text-sm font-medium">WhatsApp</span>
