@@ -21,7 +21,7 @@ const inter = Inter({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#1B2A4A",
+  themeColor: "#01132F",
 };
 
 export const metadata: Metadata = {
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Isabella Cortez" }],
   icons: {
-    icon: [{ url: "/logo.svg", type: "image/svg+xml" }, { url: "/favicon-32.png", sizes: "32x32" }],
+    icon: "/favicon-32.png",
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
@@ -86,7 +86,7 @@ const jsonLd = {
   "@type": "Attorney",
   name: "Isabella Cortez",
   image: `${SITE_URL}/foto-hero.jpg`,
-  logo: `${SITE_URL}/logo.svg`,
+  logo: `${SITE_URL}/logo-round.webp`,
   telephone: "+55 16 99263-1754",
   url: SITE_URL,
   priceRange: "$$",
