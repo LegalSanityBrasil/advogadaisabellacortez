@@ -9,20 +9,20 @@ const config: Config = {
     extend: {
       colors: {
         navy: {
-          950: "#04101E",
-          900: "#0F2343",
-          800: "#152C52",
-          700: "#1C3A66",
-          500: "#2E4E80",
+          950: "#101A30",
+          900: "#1B2A4A",
+          800: "#24365E",
+          700: "#2E4474",
+          500: "#4A6396",
         },
-        ink: "#16233D",
+        ink: "#1B2A4A",
         gold: {
-          DEFAULT: "#C9A227",
-          light: "#F0CB7E",
-          dim: "#B08E2A",
+          DEFAULT: "#C9A86A",
+          light: "#E3CD9E",
+          dim: "#A8894F",
         },
-        paper: "#F7F8FA",
-        mist: "#EDEFF3",
+        paper: "#F8F6F1",
+        mist: "#EFE9DC",
       },
       fontFamily: {
         display: ["var(--font-cormorant)", "serif"],
@@ -35,8 +35,8 @@ const config: Config = {
         container: "1200px",
       },
       boxShadow: {
-        soft: "0 20px 60px -20px rgba(15, 35, 67, 0.25)",
-        card: "0 10px 40px -12px rgba(15, 35, 67, 0.15)",
+        soft: "0 20px 60px -20px rgba(27, 42, 74, 0.25)",
+        card: "0 10px 40px -12px rgba(27, 42, 74, 0.15)",
       },
       keyframes: {
         fadeUp: {
