@@ -1,4 +1,4 @@
-import Logo from "@/components/Logo";
+import Image from "next/image";
 import { Instagram, Mail, MessageCircle } from "lucide-react";
 import { buildWhatsAppLink } from "@/lib/constants";
 
@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="bg-navy-950 text-white/50 py-14 border-t border-white/5">
       <div className="container-xl flex flex-col md:flex-row items-center justify-between gap-8">
         <div className="flex flex-col items-center md:items-start gap-4">
-          <span className="flex items-center gap-3"><Logo size={52} /><span className="leading-none text-left"><span className="block font-display text-2xl text-white">Isabella Cortez</span><span className="block text-[0.6rem] uppercase tracking-[0.35em] text-gold mt-1">Advocacia</span></span></span>
+          <span className="flex items-center gap-4"><Image src="/logo-round.webp" alt="Isabella Cortez Advocacia" width={76} height={76} className="rounded-full" /><span className="leading-none text-left"><span className="block font-display text-3xl text-white">Isabella Cortez</span><span className="block text-[0.65rem] uppercase tracking-[0.4em] text-gold mt-2">Advocacia</span><span className="block text-[0.6rem] uppercase tracking-[0.2em] text-white/50 mt-2">Empresarial · Trabalhista · Previdenciária</span></span></span>
           <p className="text-xs text-center md:text-left max-w-xs">
             Soluções Jurídicas para Pessoas e Empresas
             <br />
