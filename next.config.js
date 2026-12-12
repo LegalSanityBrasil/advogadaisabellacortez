@@ -4,6 +4,11 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async rewrites() {
+    return [
+      { source: "/agentes", destination: "/agentes/index.html" },
+    ];
+  },
 };
 
 module.exports = nextConfig;
