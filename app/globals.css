@@ -21,17 +21,17 @@ html {
 }
 
 body {
-  color: #16233D;
+  color: #1B2A4A;
   background-color: #ffffff;
 }
 
 ::selection {
-  background-color: #C9A227;
-  color: #0F2343;
+  background-color: #C9A86A;
+  color: #1B2A4A;
 }
 
 :focus-visible {
-  outline: 2px solid #C9A227;
+  outline: 2px solid #C9A86A;
   outline-offset: 3px;
 }
 
@@ -57,3 +57,6 @@ body {
   text-transform: uppercase;
   font-weight: 600;
 }
+
+.gold-text{background:linear-gradient(100deg,#A8894F,#E3CD9E 45%,#C9A86A 70%,#A8894F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,106,.28);backdrop-filter:blur(10px)}
