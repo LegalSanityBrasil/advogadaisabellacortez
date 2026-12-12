@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { CalendarCheck, MessageCircle, Check } from "lucide-react";
 import { buildWhatsAppLink } from "@/lib/constants";
 
@@ -75,14 +75,16 @@ export default function Hero() {
               stroke="#C9A227"
               strokeWidth="2"
               strokeLinecap="round"
-              variants={{
-                hidden: { pathLength: 0, opacity: 0 },
-                show: {
-                  pathLength: 1,
-                  opacity: 1,
-                  transition: { duration: 1.4, delay: 0.6, ease: "easeInOut" },
-                },
-              }}
+              variants={
+                {
+                  hidden: { pathLength: 0, opacity: 0 },
+                  show: {
+                    pathLength: 1,
+                    opacity: 1,
+                    transition: { duration: 1.4, delay: 0.6, ease: "easeInOut" },
+                  },
+                } as unknown as Variants
+              }
             />
           </motion.svg>
 
