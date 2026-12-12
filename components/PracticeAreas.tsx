@@ -68,7 +68,7 @@ function AreaCard({ area, index }: { area: Area; index: number }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.6, delay: index * 0.1 }}
-      className="group relative flex flex-col rounded-2xl border border-navy-900/10 bg-white p-8 hover:border-gold/50 hover:shadow-card transition-all duration-300"
+      className="group relative flex flex-col rounded-2xl border border-navy-900/10 bg-white p-8 hover:border-gold/60 hover:shadow-card hover:-translate-y-1.5 transition-all duration-300 before:absolute before:inset-x-8 before:top-0 before:h-0.5 before:bg-gradient-to-r before:from-transparent before:via-gold before:to-transparent"
     >
       <span className="font-display text-4xl text-gold/70 mb-6">
         {String(index + 1).padStart(2, "0")}
