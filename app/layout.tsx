@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { SITE_URL } from "@/lib/constants";
+import { FAQS } from "@/lib/faqs";
 import WhatsAppFloatingButton from "@/components/WhatsAppFloatingButton";
 
 const cormorant = Cormorant_Garamond({
@@ -20,7 +21,7 @@ const inter = Inter({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#0F2343",
+  themeColor: "#1B2A4A",
 };
 
 export const metadata: Metadata = {
@@ -29,23 +30,25 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   title: {
-    default: "Isabella Cortez Advocacia | Soluções Jurídicas para Pessoas e Empresas",
+    default: "Advogada Previdenciária e Trabalhista | Isabella Cortez — Atendimento Online",
     template: "%s | Isabella Cortez Advocacia",
   },
   description:
-    "Advocacia previdenciária, trabalhista e empresarial com atendimento humanizado, transparente e online. Fale agora com a Dra. Isabella Cortez pelo WhatsApp.",
+    "Advogada previdenciária e trabalhista: aposentadorias e benefícios do INSS, verbas rescisórias e consultoria empresarial. Atendimento online em todo o Brasil. Fale com a Dra. Isabella Cortez (OAB/SP 525.315) pelo WhatsApp.",
   keywords: [
-    "advogada",
-    "advocacia previdenciária",
-    "advocacia trabalhista",
-    "advocacia empresarial",
-    "aposentadoria",
+    "advogada previdenciária",
+    "advogada trabalhista",
+    "aposentadoria INSS",
+    "benefícios do INSS",
     "revisão de benefício",
-    "consultoria jurídica",
+    "BPC LOAS",
+    "verbas rescisórias",
+    "advocacia empresarial",
+    "atendimento jurídico online",
   ],
   authors: [{ name: "Isabella Cortez" }],
   icons: {
-    icon: "/favicon-32.png",
+    icon: [{ url: "/logo.svg", type: "image/svg+xml" }, { url: "/favicon-32.png", sizes: "32x32" }],
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
@@ -53,9 +56,9 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: SITE_URL,
     siteName: "Isabella Cortez Advocacia",
-    title: "Isabella Cortez Advocacia | Soluções Jurídicas para Pessoas e Empresas",
+    title: "Advogada Previdenciária e Trabalhista | Isabella Cortez",
     description:
-      "Atendimento jurídico personalizado, transparente e online em Direito Previdenciário, Trabalhista e Empresarial.",
+      "Aposentadorias e benefícios do INSS, direitos trabalhistas e consultoria empresarial. Atendimento online em todo o Brasil.",
     images: [
       {
         url: "/foto-hero.jpg",
@@ -83,11 +86,12 @@ const jsonLd = {
   "@type": "Attorney",
   name: "Isabella Cortez",
   image: `${SITE_URL}/foto-hero.jpg`,
-  logo: `${SITE_URL}/logo-full.png`,
+  logo: `${SITE_URL}/logo.svg`,
   telephone: "+55 16 99263-1754",
   url: SITE_URL,
   priceRange: "$$",
-  areaServed: "BR",
+  areaServed: { "@type": "Country", name: "Brasil" },
+  availableLanguage: "pt-BR",
   identifier: "OAB/SP 525.315",
   address: {
     "@type": "PostalAddress",
@@ -112,6 +116,20 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: FAQS.map((f) => ({
+                "@type": "Question",
+                name: f.q,
+                acceptedAnswer: { "@type": "Answer", text: f.a },
+              })),
+            }),
+          }}
         />
         {children}
         <WhatsAppFloatingButton />
