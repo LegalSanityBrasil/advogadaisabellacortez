@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
+import Logo from "@/components/Logo";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { NAV_LINKS, buildWhatsAppLink } from "@/lib/constants";
@@ -34,18 +34,10 @@ export default function Header() {
     >
       <div className="container-xl flex items-center justify-between h-20">
         <a href="#inicio" className="flex items-center gap-3 group">
-          <span className="relative w-11 h-11 rounded-full overflow-hidden bg-navy-950 shrink-0 ring-1 ring-gold/30">
-            <Image
-              src="/logo-mark.png"
-              alt="Isabella Cortez"
-              fill
-              sizes="44px"
-              className="object-cover scale-125"
-              priority
-            />
-          </span>
-          <span className="font-display text-2xl tracking-wide text-navy-900 transition-colors">
-            Isabella Cortez
+          <Logo size={44} className="shrink-0 drop-shadow" />
+          <span className={`leading-none transition-colors ${scrolled ? "text-navy-900" : "text-white"}`}>
+            <span className="block font-display text-2xl tracking-wide">Isabella Cortez</span>
+            <span className="block text-[0.6rem] uppercase tracking-[0.35em] text-gold mt-1">Advocacia</span>
           </span>
         </a>
 
@@ -54,7 +46,7 @@ export default function Header() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-ink/80 hover:text-navy-900 transition-colors relative group"
+              className={`text-sm transition-colors relative group ${scrolled ? "text-ink/80 hover:text-navy-900" : "text-white/80 hover:text-white"}`}
             >
               {link.label}
               <span className="absolute -bottom-1 left-0 w-0 h-px bg-gold transition-all duration-300 group-hover:w-full" />
@@ -67,7 +59,7 @@ export default function Header() {
             href={buildWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-navy-900 text-white text-sm font-medium px-5 py-2.5 hover:bg-navy-800 transition-colors"
+            className="inline-flex items-center gap-2 rounded-full bg-gold text-navy-950 text-sm font-semibold px-5 py-2.5 hover:bg-gold-light transition-colors"
           >
             <MessageCircle size={16} strokeWidth={2} />
             Fale no WhatsApp
@@ -77,7 +69,7 @@ export default function Header() {
         <button
           aria-label="Abrir menu"
           onClick={() => setOpen(true)}
-          className="lg:hidden text-navy-900"
+          className={`lg:hidden ${scrolled ? "text-navy-900" : "text-white"}`}
         >
           <Menu size={26} />
         </button>
@@ -94,15 +86,7 @@ export default function Header() {
           >
             <div className="container-xl flex items-center justify-between h-20">
               <span className="flex items-center gap-3">
-                <span className="relative w-9 h-9 rounded-full overflow-hidden ring-1 ring-gold/40 shrink-0">
-                  <Image
-                    src="/logo-mark.png"
-                    alt="Isabella Cortez"
-                    fill
-                    sizes="36px"
-                    className="object-cover scale-125"
-                  />
-                </span>
+                <Logo size={38} className="shrink-0" />
                 <span className="font-display text-2xl text-white">
                   Isabella Cortez
                 </span>
