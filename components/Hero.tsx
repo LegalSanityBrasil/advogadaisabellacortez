@@ -4,7 +4,6 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { CalendarCheck, MessageCircle, Check, Scale } from "lucide-react";
 import { buildWhatsAppLink } from "@/lib/constants";
-import Logo from "@/components/Logo";
 
 const TRUST_ITEMS = [
   "Atendimento personalizado",
@@ -25,7 +24,7 @@ export default function Hero() {
       <div className="container-xl relative grid lg:grid-cols-[1.05fr_0.95fr] gap-14 items-center pt-36 pb-20 md:pt-44 md:pb-28">
         <div>
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="flex items-center gap-4 mb-8">
-            <Logo size={58} />
+            <Image src="/logo-round.webp" alt="Monograma Isabella Cortez Advocacia" width={58} height={58} className="rounded-full" priority />
             <span className="glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs uppercase tracking-[0.2em] text-gold-light">
               <Scale size={14} /> OAB/SP 525.315
             </span>
