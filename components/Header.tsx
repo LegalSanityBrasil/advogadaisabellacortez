@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Logo from "@/components/Logo";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { NAV_LINKS, buildWhatsAppLink } from "@/lib/constants";
@@ -34,7 +34,7 @@ export default function Header() {
     >
       <div className="container-xl flex items-center justify-between h-20">
         <a href="#inicio" className="flex items-center gap-3 group">
-          <Logo size={44} className="shrink-0 drop-shadow" />
+          <Image src="/logo-round.webp" alt="Isabella Cortez Advocacia" width={44} height={44} className="rounded-full shrink-0" priority />
           <span className={`leading-none transition-colors ${scrolled ? "text-navy-900" : "text-white"}`}>
             <span className="block font-display text-2xl tracking-wide">Isabella Cortez</span>
             <span className="block text-[0.6rem] uppercase tracking-[0.35em] text-gold mt-1">Advocacia</span>
@@ -86,7 +86,7 @@ export default function Header() {
           >
             <div className="container-xl flex items-center justify-between h-20">
               <span className="flex items-center gap-3">
-                <Logo size={38} className="shrink-0" />
+                <Image src="/logo-round.webp" alt="Isabella Cortez Advocacia" width={38} height={38} className="rounded-full shrink-0" />
                 <span className="font-display text-2xl text-white">
                   Isabella Cortez
                 </span>
