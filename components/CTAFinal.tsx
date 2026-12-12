@@ -49,7 +49,7 @@ export default function CTAFinal() {
             href={buildWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 rounded-full bg-white text-navy-900 text-base font-semibold px-9 py-5 hover:bg-gold-light transition-colors shadow-soft"
+            className="inline-flex items-center gap-3 rounded-full bg-gold text-navy-950 text-base font-semibold px-9 py-5 hover:bg-gold-light hover:-translate-y-0.5 transition-colors shadow-soft"
           >
             <MessageCircle size={20} />
             Falar pelo WhatsApp
