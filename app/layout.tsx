@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { SITE_URL } from "@/lib/constants";
@@ -19,8 +19,15 @@ const inter = Inter({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#0F2343",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: SITE_URL,
+  },
   title: {
     default: "Isabella Cortez Advocacia | Soluções Jurídicas para Pessoas e Empresas",
     template: "%s | Isabella Cortez Advocacia",
@@ -51,10 +58,10 @@ export const metadata: Metadata = {
       "Atendimento jurídico personalizado, transparente e online em Direito Previdenciário, Trabalhista e Empresarial.",
     images: [
       {
-        url: "/logo-full.png",
-        width: 900,
-        height: 900,
-        alt: "Isabella Cortez Advocacia",
+        url: "/foto-hero.jpg",
+        width: 854,
+        height: 1280,
+        alt: "Dra. Isabella Cortez — OAB/SP 525.315",
       },
     ],
   },
@@ -63,7 +70,7 @@ export const metadata: Metadata = {
     title: "Isabella Cortez Advocacia",
     description:
       "Soluções jurídicas com atendimento humanizado para pessoas e empresas.",
-    images: ["/logo-full.png"],
+    images: ["/foto-hero.jpg"],
   },
   robots: {
     index: true,
@@ -75,7 +82,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Attorney",
   name: "Isabella Cortez",
-  image: `${SITE_URL}/logo-full.png`,
+  image: `${SITE_URL}/foto-hero.jpg`,
+  logo: `${SITE_URL}/logo-full.png`,
+  telephone: "+55 16 99263-1754",
   url: SITE_URL,
   priceRange: "$$",
   areaServed: "BR",
@@ -89,7 +98,7 @@ const jsonLd = {
     "Direito Trabalhista",
     "Direito Empresarial",
   ],
-  sameAs: [],
+  sameAs: ["https://instagram.com/advogadaisabellacortez"],
 };
 
 export default function RootLayout({
