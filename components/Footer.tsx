@@ -51,10 +51,35 @@ export default function Footer() {
           </a>
         </div>
 
-        <p className="text-xs text-center md:text-right">
-          © {year} Isabella Cortez Advocacia.
-          <br className="hidden md:block" /> Todos os direitos reservados.
-        </p>
+        <div className="text-xs text-center md:text-right space-y-2">
+          <p>
+            WhatsApp comercial:{" "}
+            <a
+              href={buildWhatsAppLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold-light/80 hover:text-gold-light transition-colors"
+            >
+              (16) 99263-1754
+            </a>
+          </p>
+          <p>
+            Também atua com consultoria sanitária na{" "}
+            <a
+              href="https://www.legalsanitybrasil.com.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-gold-light transition-colors underline underline-offset-2"
+            >
+              Legal Sanity Brasil
+            </a>
+            .
+          </p>
+          <p>
+            © {year} Isabella Cortez Advocacia.
+            <br className="hidden md:block" /> Todos os direitos reservados.
+          </p>
+        </div>
       </div>
     </footer>
   );
