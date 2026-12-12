@@ -18,4 +18,4 @@ export const NAV_LINKS = [
   { label: "Contato", href: "#contato" },
 ];
 
-export const SITE_URL = "https://isabellacortez.adv.br";
+export const SITE_URL = "https://isabellacortez.legalsanitybrasil.com.br";
