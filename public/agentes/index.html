@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aposentadoria de Agentes de Saúde e Endemias — Dra. Isabella Cortez</title>
+<meta name="description" content="A EC 140/2026 criou uma aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às endemias. Responda e receba a análise inicial do seu caso.">
+<style>
+  :root{--navy:#16263f;--navy2:#0e1a2e;--gold:#c9a86a;--gold2:#a8894f;--cream:#f8f5ee;--ink:#1c2433;--muted:#5b6577;--line:#e5ddcb}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+  /* topo */
+  .topbar{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;justify-content:center}
+  .topbar img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);background:#fff}
+  .topbar .who{text-align:left}
+  .topbar .who b{font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:600;letter-spacing:.3px;display:block}
+  .topbar .who span{font-size:12.5px;color:#cdd6e6;letter-spacing:.4px}
+  /* hero */
+  .hero{position:relative;max-height:340px;overflow:hidden}
+  .hero img{width:100%;max-width:100%;height:340px;object-fit:cover;object-position:center 30%;display:block}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,46,.05) 40%,rgba(14,26,46,.88) 100%)}
+  .hero .cap{position:absolute;left:0;right:0;bottom:0;padding:20px;color:#fff;max-width:640px;margin:0 auto}
+  .hero .kicker{font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:6px}
+  .hero h1{font-family:Georgia,serif;font-size:29px;line-height:1.2;font-weight:600}
+  /* confiança */
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;padding:14px 18px 4px;font-size:13px;color:var(--muted)}
+  .trust span{display:flex;align-items:center;gap:6px}
+  .trust svg{width:15px;height:15px;stroke:var(--gold2);fill:none;stroke-width:2;flex:none}
+  /* progresso */
+  .progresswrap{max-width:640px;width:100%;margin:16px auto 0;padding:0 20px}
+  .progresslabel{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:7px;display:flex;justify-content:space-between}
+  .progress{height:5px;background:#e9e2d2;border-radius:3px;overflow:hidden}
+  .progress div{height:100%;background:linear-gradient(90deg,var(--gold2),var(--gold));width:0;transition:width .4s ease}
+  /* cartão */
+  main{flex:1;display:flex;justify-content:center;padding:22px 20px 44px}
+  .card{width:100%;max-width:640px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 45px rgba(22,38,63,.10);padding:34px 30px 30px}
+  @media(max-width:560px){.card{padding:26px 20px 24px}.hero h1{font-size:24px}.hero img{height:270px}h2{font-size:23px}}
+  @media(max-width:380px){.topbar{gap:10px;padding:12px 14px}.topbar img{width:44px;height:44px}.topbar .who b{font-size:16.5px}.topbar .who span{font-size:11.5px}.hero h1{font-size:21px}.opt{font-size:15.5px;padding:15px 14px}.btn{font-size:16px;padding:16px}}
+  @media(min-width:1024px){.hero img{height:380px}.hero{max-height:380px}}
+  .step{animation:fade .35s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .kicker{font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);font-weight:700;margin-bottom:10px}
+  h2{font-family:Georgia,serif;font-size:26px;line-height:1.28;font-weight:600;color:var(--navy);margin-bottom:10px}
+  .hint{font-size:15.5px;color:var(--muted);line-height:1.6;margin-bottom:22px}
+  .opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--cream);border:1.5px solid var(--line);color:var(--ink);border-radius:14px;padding:17px 18px;font-size:16.5px;margin-bottom:11px;cursor:pointer;transition:all .15s;font-family:inherit}
+  .opt .dot{width:20px;height:20px;border:2px solid var(--gold);border-radius:50%;flex:none}
+  .opt:hover{border-color:var(--gold);background:#f3ecdc}
+  .opt.selected{border-color:var(--gold2);background:#f3ecdc}
+  .opt.selected .dot{background:var(--gold);box-shadow:inset 0 0 0 3px #fff}
+  input[type=text],input[type=number]{width:100%;background:var(--cream);border:1.5px solid var(--line);border-radius:14px;padding:17px 18px;font-size:17px;color:var(--ink);margin-bottom:14px;outline:none;font-family:inherit}
+  input:focus{border-color:var(--gold)}
+  .btn{display:block;width:100%;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border:none;border-radius:14px;padding:18px;font-size:17.5px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit;box-shadow:0 10px 24px rgba(22,38,63,.25)}
+  .btn:active{transform:translateY(1px)}
+  .btn.whats{background:linear-gradient(135deg,#1eb85a,#128c43);box-shadow:0 10px 24px rgba(18,140,67,.30)}
+  .back{background:none;border:none;color:var(--muted);font-size:14.5px;cursor:pointer;margin-top:16px;padding:6px 0;font-family:inherit}
+  .photo{width:100%;border-radius:14px;display:block;margin-bottom:20px;aspect-ratio:16/9;object-fit:cover}
+  .summary{overflow-wrap:anywhere;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:15px;line-height:1.75;margin-bottom:20px;white-space:pre-line;color:var(--ink)}
+  .sealend{width:74px;height:74px;border-radius:50%;object-fit:cover;border:2.5px solid var(--gold);display:block;margin:0 auto 16px;background:#fff}
+  .center{text-align:center}
+  /* rodapé */
+  footer{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#cdd6e6;padding:26px 20px 30px;text-align:center}
+  footer img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);background:#fff;margin-bottom:10px}
+  footer b{font-family:Georgia,serif;color:#fff;font-size:16.5px;display:block;font-weight:600}
+  footer p{font-size:12.5px;line-height:1.7;margin-top:5px}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <img src="/logo-round.webp" alt="Logo Isabella Cortez">
+  <div class="who"><b>Dra. Isabella Cortez</b><span>Advogada Previdenciária · OAB/SP 525.315</span></div>
+</div>
+
+<div class="hero">
+  <img src="/agentes/hero.jpg" alt="Agente comunitária de saúde em visita domiciliar">
+  <div class="shade"></div>
+  <div class="cap">
+    <div class="kicker">EC 140/2026 · Nova regra</div>
+    <h1>Aposentadoria de agentes de saúde e endemias</h1>
+  </div>
+</div>
+
+<div class="trust">
+  <span><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Atendimento com sigilo profissional</span>
+  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Leva menos de 2 minutos</span>
+  <span><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>Nenhum documento pedido agora</span>
+  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Online, para todo o Brasil</span>
+</div>
+
+<div class="progresswrap">
+  <div class="progresslabel"><span id="plabel">Análise inicial</span><span id="pcount"></span></div>
+  <div class="progress"><div id="bar"></div></div>
+</div>
+
+<main><div class="card" id="card"></div></main>
+
+<footer>
+  <img src="/logo-round.webp" alt="Logo Isabella Cortez">
+  <b>Isabella Cortez — Advocacia Previdenciária</b>
+  <p>OAB/SP 525.315 · WhatsApp (16) 99263-1754 · isabellacortez.legalsanitybrasil.com.br</p>
+  <p>Conteúdo informativo sobre a Emenda Constitucional 140/2026. Cada caso precisa de análise individual.<br>Seus dados são usados apenas para a análise inicial e tratados com sigilo profissional.</p>
+</footer>
+
+<script>
+const WHATS = "5516992631754";
+const answers = {};
+const steps = [
+  {id:"intro", type:"intro"},
+  {id:"categoria", q:"Você atua como:", type:"options",
+   options:["Agente comunitário(a) de saúde","Agente de combate às endemias","Agente indígena de saúde/saneamento","Outra função"]},
+  {id:"sexo", q:"Você é:", hint:"A idade da nova regra é diferente para mulheres e homens, por isso perguntamos.", type:"options",
+   options:["Mulher","Homem"]},
+  {id:"vinculo", q:"Hoje, seu vínculo com a prefeitura é:", type:"options",
+   options:["Concursado(a) / efetivo(a)","Contratado(a) temporário(a)","Terceirizado(a)","CLT de organização social ou empresa","Não sei"]},
+  {id:"regime", q:"Você contribui para:", type:"options",
+   options:["INSS","Regime próprio do município","Não sei"]},
+  {id:"idade", q:"Quantos anos você tem?", type:"number", placeholder:"Sua idade (só o número)"},
+  {id:"tempoAgente", q:"Há quantos anos você trabalha como agente?",
+   hint:"Conte desde o primeiro contrato, mesmo se teve pausa no meio.", type:"number", placeholder:"Anos como agente (só o número)"},
+  {id:"jaEraAgente", q:"Em outubro de 2026, você já trabalhava como agente?",
+   hint:"Quem já era agente quando a regra nova saiu tem direito à idade menor da transição.", type:"options",
+   options:["Sim, já era agente","Não, entrei depois","Não lembro"]},
+  {id:"situacao", q:"Hoje você:", type:"options",
+   options:["Está trabalhando como agente","Está afastado(a) / de licença","Saiu da função de agente","Está aposentado(a)"]},
+  {id:"tempoTotal", q:"Somando todos os trabalhos da sua vida, há quantos anos você contribui para a previdência, mais ou menos?",
+   hint:"Outros empregos, roça, trabalho autônomo — tudo conta. Se não souber exato, coloque o número aproximado.", type:"number", placeholder:"Anos de contribuição (só o número)"},
+  {id:"outroTrabalho", q:"Além de agente, você teve outro trabalho?",
+   hint:"Se teve, escreva qual era a atividade e por quantos anos. Ex.: pedreiro, 8 anos.", type:"text", placeholder:"Atividade e tempo — ou escreva: não tive"},
+  {id:"outroContribuia", q:"Nesse outro trabalho, você contribuía para a previdência?", type:"options",
+   showIf:()=>answers.outroTrabalho && !/^n[aã]o/i.test(answers.outroTrabalho.trim()),
+   options:["Sim, contribuía","Não contribuía","Não sei"]},
+  {id:"seletivo", q:"Quando você entrou, foi por processo seletivo público da prefeitura?",
+   type:"options", showIf:()=>["Contratado(a) temporário(a)","Terceirizado(a)","CLT de organização social ou empresa"].includes(answers.vinculo),
+   options:["Sim, depois de 2006","Sim, antes de 2006","Não, foi indicação / contrato direto","Não lembro"]},
+  {id:"insalubridade", q:"Você recebe (ou já recebeu) adicional de insalubridade como agente?", type:"options",
+   options:["Recebo atualmente","Já recebi, hoje não","Nunca recebi","Não sei"]},
+  {id:"pedido", q:"Você já pediu aposentadoria alguma vez?", type:"options",
+   options:["Nunca pedi","Pedi e foi negado","Pedi e estou aguardando","Já sou aposentado(a)"]},
+  {id:"semContribuir", q:"Teve algum período como agente em que a prefeitura NÃO recolheu sua contribuição?", hint:"Isso é comum com contratados e muda a conta do tempo.", type:"options",
+   options:["Sim, teve período sem recolher","Não, sempre recolheu","Não sei"]},
+  {id:"beneficio", q:"Você já recebe algum benefício hoje?", type:"options",
+   options:["Não recebo nenhum","Aposentadoria","Pensão por morte","BPC/LOAS","Outro benefício"]},
+  {id:"intencao", q:"O que você procura agora?", type:"options",
+   options:["Quero me aposentar o quanto antes","Quero planejar para os próximos anos","Só quero entender a regra nova","Já tenho advogado cuidando disso"]},
+  {id:"dor", q:"O que mais te preocupa hoje?", type:"options",
+   options:["Trabalhar mais anos do que o necessário","Ter o pedido de aposentadoria negado","Perder tempo de contribuição que já paguei","Não saber quando vou poder parar","Minha saúde não aguenta esperar muito"]},
+  {id:"agendar", q:"Quer que a gente monte o seu plano de aposentadoria?",
+   hint:()=>{ const d = (answers.dor||"").toLowerCase();
+     const espelho = {
+       "trabalhar mais anos do que o necessário":"Ninguém merece trabalhar anos a mais por falta de informação. Na conversa, vamos calcular exatamente quando você pode parar — nem um ano depois do necessário.",
+       "ter o pedido de aposentadoria negado":"Um pedido negado custa meses de espera. Na conversa, vamos conferir cada requisito antes de qualquer pedido, para você não correr esse risco.",
+       "perder tempo de contribuição que já paguei":"Tempo de contribuição perdido é dinheiro perdido. Na conversa, vamos mapear todos os seus períodos e proteger cada ano que você já pagou.",
+       "não saber quando vou poder parar":"Viver sem saber quando vai poder parar é exaustivo. Na conversa, você sai com uma data clara e o caminho até ela.",
+       "minha saúde não aguenta esperar muito":"Sua saúde vem primeiro. Na conversa, vamos buscar o caminho mais rápido e seguro para você se aposentar sem esperar além do necessário."
+     }[d] || "Na conversa, vamos analisar o seu caso com calma e montar o seu plano.";
+     return espelho + " É uma videochamada de cerca de 30 minutos, pelo celular, sem sair de casa — e você só decide qualquer próximo passo depois de entender o seu caso."; },
+   type:"options",
+   options:["Sim, quero montar meu plano","Quero primeiro receber a análise inicial","Agora não"]},
+  {id:"horario", q:"Qual o melhor horário para falarmos com você no WhatsApp?", type:"options",
+   options:["Manhã","Tarde","Noite","Qualquer horário"]},
+  {id:"nome", q:"Para fechar: qual é o seu nome e a sua cidade/UF?", type:"text", placeholder:"Ex.: Maria Silva — Ribeirão Preto/SP"},
+  {id:"fim", type:"end"}
+];
+let current = 0;
+const card = document.getElementById("card");
+const bar = document.getElementById("bar");
+const plabel = document.getElementById("plabel");
+const pcount = document.getElementById("pcount");
+const visibleSteps = () => steps.filter(s => !s.showIf || s.showIf());
+const questionSteps = () => visibleSteps().filter(s => s.type === "options" || s.type === "number" || s.type === "text");
+
+function render(){
+  const step = steps[current];
+  const qs = questionSteps();
+  const qi = qs.indexOf(step);
+  if(step.type === "intro"){ bar.style.width = "4%"; plabel.textContent = "Análise inicial"; pcount.textContent = ""; }
+  else if(step.type === "end"){ bar.style.width = "100%"; plabel.textContent = "Quase lá"; pcount.textContent = ""; }
+  else { bar.style.width = Math.round((qi + 1) / qs.length * 100) + "%"; plabel.textContent = "Análise inicial"; pcount.textContent = "Pergunta " + (qi + 1) + " de " + qs.length; }
+
+  let html = "";
+  if(step.type === "intro"){
+    html = `<div class="step">
+      <div class="kicker">Você cuida da saúde de todos. E a sua aposentadoria?</div>
+      <h2>Descubra se a nova regra já vale para você</h2>
+      <p class="hint">A Emenda Constitucional 140/2026 criou uma aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às endemias — com idade menor na transição para quem já exercia a função. Responda algumas perguntas rápidas e receba a <strong>análise inicial do seu caso</strong> no WhatsApp. Vamos analisar suas respostas uma a uma.</p>
+      <img class="photo" src="/agentes/endemias.jpg" alt="Agente de combate às endemias em inspeção">
+      <button class="btn" onclick="next()">Começar minha análise</button>
+      <p class="hint center" style="margin:14px 0 0;font-size:13.5px">Sem compromisso. Nenhum documento é pedido nesta etapa.</p></div>`;
+  } else if(step.type === "options"){
+    html = `<div class="step"><div class="kicker">Pergunta ${qi + 1} de ${qs.length}</div><h2>${step.q}</h2>
+      ${step.hint ? `<p class="hint">${typeof step.hint === "function" ? step.hint() : step.hint}</p>` : `<div style="height:12px"></div>`}
+      ${step.options.map(o=>`<button class="opt" onclick="choose('${step.id}', this)"><span class="dot"></span>${o}</button>`).join("")}
+      <button class="back" onclick="back()">← Voltar</button></div>`;
+  } else if(step.type === "number" || step.type === "text"){
+    html = `<div class="step"><div class="kicker">Pergunta ${qi + 1} de ${qs.length}</div><h2>${step.q}</h2>
+      ${step.hint ? `<p class="hint">${step.hint}</p>` : `<div style="height:12px"></div>`}
+      <input id="field" type="${step.type}" inputmode="${step.type==="number"?"numeric":"text"}" placeholder="${step.placeholder}">
+      <button class="btn" onclick="submitField('${step.id}')">Continuar</button>
+      <button class="back" onclick="back()">← Voltar</button></div>`;
+  } else if(step.type === "end"){
+    const lines = summaryLines();
+    const msg = encodeURIComponent("Olá! Respondi o formulário da aposentadoria de agentes (EC 140/2026) e quero a análise inicial do meu caso.\n\n" + lines.join("\n") + "\n\nRef: " + classificacao());
+    html = `<div class="step center">
+      <img class="sealend" src="/logo-round.webp" alt="Logo Isabella Cortez">
+      <h2>Obrigada pelas respostas!</h2>
+      <p class="hint">Para concluir, toque no botão abaixo: suas respostas chegam prontinhas no nosso WhatsApp e <strong>entraremos em contato com o resultado da análise inicial</strong> do seu caso, em horário comercial.</p>
+      <div class="summary" style="text-align:left">${lines.join("\n")}</div>
+      <label style="display:flex;gap:10px;align-items:flex-start;text-align:left;font-size:13.5px;color:var(--muted);line-height:1.5;margin-bottom:16px;cursor:pointer">
+        <input type="checkbox" id="consent" style="width:19px;height:19px;margin-top:1px;accent-color:var(--gold2)">
+        <span>Autorizo o escritório de Isabella Cortez a usar minhas respostas apenas para a análise inicial do meu caso e para entrar em contato comigo pelo WhatsApp, com sigilo profissional.</span>
+      </label>
+      <a class="btn whats" id="sendbtn" href="https://wa.me/${WHATS}?text=${msg}" target="_blank" rel="noopener" onclick="return checkConsent()">Enviar minhas respostas pelo WhatsApp</a>
+      <button class="back" onclick="back()">← Revisar respostas</button></div>`;
+  }
+  card.innerHTML = html;
+  const field = document.getElementById("field");
+  if(field){ field.focus(); field.addEventListener("keydown", e=>{ if(e.key==="Enter") submitField(step.id); }); }
+}
+function classificacao(){
+  if(answers.categoria === "Outra função") return "X";
+  const idade = parseInt(answers.idade)||0, ta = parseInt(answers.tempoAgente)||0, tt = parseInt(answers.tempoTotal)||0;
+  const base = answers.sexo === "Mulher" ? 50 : 52;
+  const reducao = Math.min(5, Math.max(0, Math.min(ta, tt) - 25));
+  const idadeMin = base - reducao;
+  const faltaIdade = idadeMin - idade, faltaAgente = 25 - ta, faltaContrib = 25 - tt;
+  const maiorFalta = Math.max(faltaIdade, faltaAgente, faltaContrib);
+  let code = maiorFalta <= 1 ? "A" : (maiorFalta <= 5 ? "B" : "C");
+  if(["Contratado(a) temporário(a)","Terceirizado(a)","CLT de organização social ou empresa"].includes(answers.vinculo)) code += "-E";
+  if(answers.pedido === "Pedi e foi negado") code += "-N";
+  return code;
+}
+function checkConsent(){
+  const c = document.getElementById("consent");
+  if(c && !c.checked){ c.parentElement.style.color = "#c0392b"; return false; }
+  return true;
+}
+function summaryLines(){
+  const labels = {categoria:"Categoria",sexo:"Sexo",vinculo:"Vínculo",regime:"Contribui para",idade:"Idade",tempoAgente:"Anos como agente",jaEraAgente:"Já era agente em out/2026",situacao:"Situação atual",tempoTotal:"Anos de contribuição (total)",outroTrabalho:"Outro trabalho",outroContribuia:"Contribuía no outro trabalho",seletivo:"Processo seletivo",insalubridade:"Adicional de insalubridade",pedido:"Pedido de aposentadoria",semContribuir:"Período sem recolhimento",beneficio:"Benefício atual",intencao:"O que procura",dor:"Maior preocupação",agendar:"Plano por videochamada",horario:"Melhor horário",nome:"Nome e cidade"};
+  return Object.keys(labels).filter(k=>answers[k]).map(k=>`${labels[k]}: ${answers[k]}`);
+}
+function choose(id, el){
+  document.querySelectorAll(".opt").forEach(o=>o.classList.remove("selected"));
+  el.classList.add("selected");
+  answers[id] = el.textContent.trim();
+  setTimeout(next, 220);
+}
+function submitField(id){
+  const v = document.getElementById("field").value.trim();
+  if(!v){ document.getElementById("field").style.borderColor = "#c0392b"; return; }
+  answers[id] = v; next();
+}
+function next(){ do{ current++; }while(current < steps.length && steps[current].showIf && !steps[current].showIf()); render(); document.querySelector("main").scrollIntoView({behavior:"smooth",block:"start"}); }
+function back(){ do{ current--; }while(current > 0 && steps[current].showIf && !steps[current].showIf()); render(); }
+render();
+</script>
+</body>
+</html>
