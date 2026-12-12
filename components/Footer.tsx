@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Logo from "@/components/Logo";
 import { Instagram, Mail, MessageCircle } from "lucide-react";
 import { buildWhatsAppLink } from "@/lib/constants";
 
@@ -9,13 +9,7 @@ export default function Footer() {
     <footer className="bg-navy-950 text-white/50 py-14 border-t border-white/5">
       <div className="container-xl flex flex-col md:flex-row items-center justify-between gap-8">
         <div className="flex flex-col items-center md:items-start gap-4">
-          <Image
-            src="/logo-full.png"
-            alt="Isabella Cortez Advocacia"
-            width={168}
-            height={168}
-            className="rounded-2xl"
-          />
+          <span className="flex items-center gap-3"><Logo size={52} /><span className="leading-none text-left"><span className="block font-display text-2xl text-white">Isabella Cortez</span><span className="block text-[0.6rem] uppercase tracking-[0.35em] text-gold mt-1">Advocacia</span></span></span>
           <p className="text-xs text-center md:text-left max-w-xs">
             Soluções Jurídicas para Pessoas e Empresas
             <br />
