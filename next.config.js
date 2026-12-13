@@ -7,6 +7,7 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: "/agentes", destination: "/agentes/index.html" },
+      { source: "/triagem", destination: "/triagem/index.html" },
     ];
   },
 };
