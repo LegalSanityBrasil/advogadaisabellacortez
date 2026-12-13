@@ -37,7 +37,7 @@ export default function Footer() {
             <Instagram size={19} />
           </a>
           <a
-            href="mailto:isabellacortez@legalsanitybrasil.com.br"
+            href="mailto:isabellacortez_@adv.oabsp.org.br"
             aria-label="E-mail"
             className="hover:text-gold-light transition-colors"
           >
